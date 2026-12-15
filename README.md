@@ -13,11 +13,11 @@
 <br>
 I'm a Computer Science and Engineering student specializing in Artificial Intelligence. I enjoy turning ideas into working software, from AI agents and data-driven systems to responsive web and mobile applications.
 
-- 🎓 Harvard CS50 graduate
-- 🤖 Building AI agents, automation, and intelligent applications
-- 🌐 Developing full-stack web and mobile experiences
-- 🚀 Passionate about hackathons, rapid prototyping, and real-world problem solving
-- 🌱 Continuously learning and exploring emerging technologies
+-  Harvard CS50 graduate
+-  Building AI agents, automation, and intelligent applications
+-  Developing full-stack web and mobile experiences
+-  Passionate about hackathons, rapid prototyping, and real-world problem solving
+-  Continuously learning and exploring emerging technologies
 
 
 ---
