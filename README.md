@@ -6,95 +6,89 @@
   </picture>
   <br><br>
 
-  <p>
-    <code>[ OPERATOR: <strong>DIYA JOSHY</strong> ]</code> &nbsp;·&nbsp;
-    <code>[ CLASS: <strong>CSE // AI EXPLORER</strong> ]</code>
-  </p>
-  <p><code>// Exploring AI. Building agents. Turning ideas into reality.</code></p>
-  <br>
 
-  <a href="https://github.com/diyaj14"><strong>[ 𝗗𝗔𝗧𝗔𝗕𝗔𝗦𝗘 ]</strong></a>
-  &nbsp;//&nbsp;
-  <a href="https://github.com/diyaj14?tab=repositories"><strong>[ 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦 ]</strong></a>
-  &nbsp;//&nbsp;
-  <!-- Replace this with your actual LinkedIn profile URL -->
-  <a href="https://www.linkedin.com/"><strong>[ 𝗖𝗢𝗠𝗠𝗦 ]</strong></a>
+
 </div>
+
+<br>
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence. I enjoy turning ideas into working software, from AI agents and data-driven systems to responsive web and mobile applications.
+
+- 🎓 Harvard CS50 graduate
+- 🤖 Building AI agents, automation, and intelligent applications
+- 🌐 Developing full-stack web and mobile experiences
+- 🚀 Passionate about hackathons, rapid prototyping, and real-world problem solving
+- 🌱 Continuously learning and exploring emerging technologies
+
 
 ---
 
-### `01 // ABOUT THE OPERATOR`
+##  FEATURED PROJECTS
 
-Hey there! I'm **Diya Joshy**, a Computer Science and Engineering student specialising in Artificial Intelligence.
+| Project | Description |
+|---|---|
+| [Campaign Budget Agent](https://github.com/diyaj14/Campaign-Budget-Agent) | A multimodal AI agent for campaign budget allocation, A/B test evaluation, and creative optimization with deterministic guardrails and independent auditing. |
+| [Nutriguard AI](https://github.com/diyaj14/nutriguard-ai) | An AI-powered personalized food quality analyzer. |
+| [OfflinePay Wallet](https://github.com/diyaj14/OfflinePay-Kotlin-Wallet-App) | A Kotlin-based offline payment wallet application. |
+| [Equinox BDA Engine](https://github.com/diyaj14/equinox-bda-engine) | A Python project focused on Big Data Analytics workflows and data processing. |
 
-I'm someone who loves exploring new technologies, experimenting with ideas, and figuring out how things work.
+---
 
-- **CS50x Graduate** – Harvard's Introduction to Computer Science.
-- Exploring **Artificial Intelligence, Machine Learning & Agentic AI**.
-- Currently experimenting with AI agents and real-world applications.
-- Learning by building, breaking things, and building them again.
-- Always open to collaborating on interesting projects and open-source initiatives.
+##  TECHNOLOGIES
 
-### `02 // CURRENT TRANSMISSIONS`
-
-Things I'm currently exploring:
-
-- **Agentic AI:** Building agents, tool calling, orchestration and multi-agent systems.
-- **Generative AI:** Exploring LLMs, RAG and AI-powered applications.
-- **Machine Learning:** Understanding fundamentals and experimenting with practical applications.
-- **Backend Development:** Python, APIs and building systems that actually work.
-
-### `03 // SELECTED PROJECTS`
-
-| Project | Description | Link |
-|---|---|---|
-| **NUTRIGUARD-AI** | AI-powered food analysis and nutrition intelligence platform. | [Live demo](https://nutriguard-ai.vercel.app/) |
-| **EQUINOX** | Big Data Analytics platform built using Streamlit. | [Live demo](https://equinox123.streamlit.app/) |
-| **C4ISR** | AI-powered defence platform combining computer vision and forensic analysis. | Add repository link |
-| **PERON** | Offline-capable payments concept with AI-assisted transaction reconciliation. | Add repository link |
-
-### `04 // ACHIEVEMENTS & MILESTONES`
-
-- **NASA Space Apps Challenge** – Global Nominee.
-- **India Innovates** – Shortlisted among the Top 12 teams; presented at Bharat Mandapam, New Delhi.
-- **Open Source** – Contributed to the `agents` repository and exploring the open-source ecosystem.
-- **Research** – Research paper presented at IIIT Kottayam in collaboration with the department HOD.
-- **Harvard CS50x** – Completed the Introduction to Computer Science course.
-
-### `05 // TECH ARSENAL`
-
-#### Frontend
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-#### Backend & Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+### FRAMEWORKS AND TOOLS
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 
-#### AI & Data
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-#### Databases & Tools
+### Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Development Environment
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Replit](https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white)
 
 ---
 
+##  GITHUB STATISTICS
+
 <div align="center">
-  <code>// END OF TRANSMISSION</code>
-  <br>
-  <em>Still learning. Still building. Always exploring.</em>
+
+![Diya's GitHub stats](https://github-readme-stats.vercel.app/api?username=diyaj14&show_icons=true&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=diyaj14&layout=compact&theme=transparent)
+
 </div>
+
+---
+
+##  LET'S CONNECT
+
+I'm always open to learning, collaboration, hackathons, and building meaningful software.
+
+-  LinkedIn: https://www.linkedin.com/in/diyarj/
+-  Email: [diyarjoshy@gmail.com](mailto:diyarjoshy@gmail.com)
+-  GitHub: [github.com/diyaj14](https://github.com/diyaj14)
+
+
+
+<div align="center">
+  <code> END OF TRANSMISSION</code>
+  <br>
+  <em>Let's make a tech-awesome world!</em>
+</div>
+
