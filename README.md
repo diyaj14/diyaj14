@@ -26,7 +26,6 @@ I'm a Computer Science and Engineering student specializing in Artificial Intell
 
 | Project | Description |
 |---|---|
-| [Campaign Budget Agent](https://github.com/diyaj14/Campaign-Budget-Agent) | A multimodal AI agent for campaign budget allocation, A/B test evaluation, and creative optimization with deterministic guardrails and independent auditing. |
 | [Nutriguard AI](https://github.com/diyaj14/nutriguard-ai) | An AI-powered personalized food quality analyzer. |
 | [OfflinePay Wallet](https://github.com/diyaj14/OfflinePay-Kotlin-Wallet-App) | A Kotlin-based offline payment wallet application. |
 | [Equinox BDA Engine](https://github.com/diyaj14/equinox-bda-engine) | A Python project focused on Big Data Analytics workflows and data processing. |
